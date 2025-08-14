@@ -1,0 +1,11 @@
+package Day2;
+
+public class Turnary {
+	public static void main (String[]args) {
+		int a=5;
+		int b=2;
+		int max=(a>b)?a:b;
+		System.out.println(max);
+	}
+
+}
